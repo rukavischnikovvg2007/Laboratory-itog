@@ -11,18 +11,20 @@
 Прямая компиляция:
 1.	Создайте паку проекта, например  С:/warehouse_system/;
 2.	В этой папке скачайте файлы:
-main.cpp
-structures.h
-validation.h
-validation.cpp
-sorting.h
-sorting.cpp
-file_operations.h
-file_operations.cpp
-analysis.h
-analysis.cpp
-ui.h
-ui.cpp
+
+1. main.cpp
+2. structures.h
+3. validation.h
+4. validation.cpp
+5. sorting.h
+6. sorting.cpp
+7. file_operations.h
+8. file_operations.cpp
+9. analysis.h
+10. analysis.cpp
+11. ui.h
+12. ui.cpp
+
 3.	Откройте командную строку (CMD) и перейдите в папку проекта С:/warehouse_system/
 
 Полный демонстрационный сценарий
