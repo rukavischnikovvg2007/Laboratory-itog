@@ -346,14 +346,14 @@
 
 Примеры файлов данных
 1. Минимальный пример (valid_small.json):
-json
-[{"sku":"TEST","ts":"2024-01-01T00:00:00","movement":"in","qty":10}]
+- json
+- [{"sku":"TEST","ts":"2024-01-01T00:00:00","movement":"in","qty":10}]
 2. Пример с несколькими записями (valid_multi.json):
-json
-[{"sku":"A001","ts":"2025-01-01T10:00:00","movement":"in","qty":100},{"sku":"A001","ts":"2025-01-02T11:00:00","movement":"out","qty":30},{"sku":"B002","ts":"2025-01-03T12:00:00","movement":"in","qty":200}]
+- json
+- [{"sku":"A001","ts":"2025-01-01T10:00:00","movement":"in","qty":100},{"sku":"A001","ts":"2025-01-02T11:00:00","movement":"out","qty":30},{"sku":"B002","ts":"2025-01-03T12:00:00","movement":"in","qty":200}]
 3. Пример невалидного файла (invalid.json):
-json
-[{"sku":"","ts":"2025-01-01T00:00:00","movement":"in","qty":100},{"sku":"TEST","ts":"invalid-time","movement":"out","qty":50}]
+- json
+- [{"sku":"","ts":"2025-01-01T00:00:00","movement":"in","qty":100},{"sku":"TEST","ts":"invalid-time","movement":"out","qty":50}]
 - Обработка ошибок
 - Система корректно обрабатывает:
 1. Отсутствующие файлы;
