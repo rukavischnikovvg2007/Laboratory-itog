@@ -1,0 +1,62 @@
+[
+    {
+        "sku": "BOLT-M6",
+        "ts": "2025-09-01T10:00:00",
+        "movement": "in",
+        "qty": 500
+    },
+    {
+        "sku": "BOLT-M6",
+        "ts": "2025-09-05T12:00:00",
+        "movement": "out",
+        "qty": 120
+    },
+    {
+        "sku": "NAIL-20",
+        "ts": "2025-09-02T09:30:00",
+        "movement": "in",
+        "qty": 1000
+    },
+    {
+        "sku": "SCREW-30",
+        "ts": "2025-09-03T14:15:00",
+        "movement": "in",
+        "qty": 300
+    },
+    {
+        "sku": "SCREW-30",
+        "ts": "2025-09-04T16:45:00",
+        "movement": "out",
+        "qty": 50
+    },
+    {
+        "sku": "BOLT-M8",
+        "ts": "2025-09-06T11:20:00",
+        "movement": "in",
+        "qty": 750
+    },
+    {
+        "sku": "NAIL-20",
+        "ts": "2025-09-07T13:10:00",
+        "movement": "out",
+        "qty": 200
+    },
+    {
+        "sku": "WASHER-10",
+        "ts": "2025-09-08T09:00:00",
+        "movement": "in",
+        "qty": 1200
+    },
+    {
+        "sku": "BOLT-M6",
+        "ts": "2025-09-09T15:30:00",
+        "movement": "out",
+        "qty": 80
+    },
+    {
+        "sku": "SCREW-30",
+        "ts": "2025-09-10T10:45:00",
+        "movement": "out",
+        "qty": 100
+    }
+]
